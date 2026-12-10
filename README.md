@@ -98,5 +98,3 @@ nestlir/
 ## Contact
 
 - [GitHub](https://github.com/nestlir)
-- [Telegram](https://t.me/nestlir)
-- [Email](mailto:nestlir@mail.ru)
